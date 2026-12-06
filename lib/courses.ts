@@ -147,22 +147,6 @@ export const COURSE_CATALOG: Record<string, TopicCatalog> = {
     courses: [
     // Auto-synced from Scout catalog — 2026-05-20T18:41:19.366Z
       {
-        name: "PCSS-MOUD Pain Core Curriculum (14 Modules — Pain, Opioids & OUD)",
-        provider: "PCSS-MOUD (Providers Clinical Support System for Medications for Opioid Use Disorder), funded by SAMHSA",
-        providerUrl: "https://pcssnow.org",
-        credits: "14 modules — credit hours vary per module (typically 0.5–1.0 AMA PRA Cat 1 each); individual module credit listed on each page AMA PRA Category 1 / AAPA Category 1 CME / Nursing Contact Hours / Pharmacy CE Credit / IPCE",
-        creditType: "AMA_PRA_1",
-        price: "Free",
-        isFree: true,
-        isHippo: false,
-        description: "Comprehensive 14-module curriculum covering pain management AND OUD — a bridge between the two. Different from PCSS SUD 101 (which covers addiction fundamentals); this curriculum focuses on chronic pain evaluation and treatment with opioid safety awareness. Topics: pain evaluation (socio-psycho-biological model), chronic pain treatments, opioid pharmacology/harms, multimodal analgesia, opioid risk assessment/mitigation, OUD in chronic pain, buprenorphine for pain, equitable patient-centered care, motivational interviewing, and more. Faculty: Melissa Weimer DO, Roger Chou MD, and others from Yale and major academic centers. Each module stands alone — physicians can complete any subset. Funded by SAMHSA cooperative agreements. Target audience includes physicians, PAs, nurses, pharmacists, psychologists, social workers, and residents. Double-counts toward both Opioid Prescribing and Substance Use CME categories.",
-        url: "https://pcssnow.org/education-training/pain-core-curriculum/",
-        accreditation: "ACCME (PCSS-MOUD / pcssnow.org — same trusted SAMHSA-funded platform as SUD 101)",
-        deaMateCompliant: true,
-        stateAcceptance: "All states accepting AMA PRA Category 1",
-        verified: "2026-04-27 (URL live; free confirmed, AMA PRA Cat 1, DEA SUD compliant, all explicit on page; no expiry dates shown)",
-      },
-      {
         name: "Pain Management and Opioids CME",
         provider: "NEJM Group (formerly NEJM Knowledge+, now with AMBOSS)",
         providerUrl: "https://pain-management-cme.nejm.org",
