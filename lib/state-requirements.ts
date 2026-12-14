@@ -952,7 +952,7 @@ const doOverrides: Partial<Record<StateCode, RequirementSeed>> = {
       topic("Opioid / controlled substance education", "2 hrs every year through 2026; 4 hrs per biennium for 2027+", "Misuse/abuse of controlled substances, prescribing of opioids, or addiction; applies to all NV DOs under NSBOM rules"),
       topic("Ethics, pain management, addiction care, or SBIRT", "2 hrs in even-numbered years", "Separate recurring even-year NSBOM requirement; SBIRT can satisfy this bucket when taken in an even-year cycle"),
       topic("SBIRT", "2 hrs one-time", "Screening, Brief Intervention, and Referral to Treatment approach to substance use disorder; within 2 years of initial licensure"),
-      topic("Suicide prevention and awareness", "Required every 4 years"),
+      topic("Suicide prevention and awareness", "Required every 4 years", "First due within 2 years of initial licensure"),
       topic("HIV stigma / bias training", "2 hrs one-time", "If providing hospital emergency or primary care services"),
       topic("Cultural competency / DEI", "2 hrs every 2 years", "Psychiatrists only; not required for non-psychiatry NV DOs"),
       mateTopic(),
