@@ -649,6 +649,7 @@ const mdRequirements: Record<StateCode, RequirementSeed> = {
     mandatoryTopics: [
       topic("New Mexico Medical Practice Act review", "1 hr every renewal"),
       topic("Pain management and controlled substances", "5 hrs every renewal", "Within first year of licensure and each renewal if DEA + NM CS registration"),
+      topic("Nutrition", "1 hr per renewal cycle", "In force since July 1, 2026; counts toward the 75-hour total, not additional (NMMB notice citing 16.10.14.11 NMAC Subsections A and B)"),
       mateTopic(),
     ],
   },
