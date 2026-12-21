@@ -731,7 +731,7 @@ const mdRequirements: Record<StateCode, RequirementSeed> = {
   },
   RI: {
     totalHours: 40,
-    totalHoursLabel: "40 hours",
+    totalHoursLabel: "40 hours — or satisfy instead via participation in an ABMS Maintenance of Certification program or the AOA's Osteopathic Continuous Certification program, which counts as the full 40 hours provided the program satisfies the nutrition CME requirement; if it does not, the nutrition hour must be completed separately (216-RICR-40-05-1 §1.5.5(A)(1), (A)(2), (B), effective Dec. 21, 2026)",
     cycleYears: 2,
     cycleLabel: "2-year renewal cycle; 216-RICR-40-05-1 §1.5.5 allows any ACCME-accredited topic area",
     mandatoryTopics: [
