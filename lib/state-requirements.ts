@@ -338,7 +338,7 @@ const mdRequirements: Record<StateCode, RequirementSeed> = {
   },
   CO: {
     totalHours: 30,
-    totalHoursLabel: "30 hours per 24-month cycle (effective for the 2027 renewal cycle)",
+    totalHoursLabel: "30 hours per 24-month cycle (effective for the 2027 renewal cycle; C.R.S. §12-240-130.5, HB24-1153)",
     cycleYears: 2,
     cycleLabel: "2-year renewal cycle; new CME framework begins with 2027 renewal",
     mandatoryTopics: [
