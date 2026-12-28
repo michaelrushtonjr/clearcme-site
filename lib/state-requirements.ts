@@ -356,7 +356,7 @@ const mdRequirements: Record<StateCode, RequirementSeed> = {
       { ...topic("Sexual assault", "1 hr first CME-required renewal, then every 6 years"), cadence: "EVERY_N_YEARS", intervalYears: 6 },
       { ...topic("Domestic violence", "1 hr first CME-required renewal, then every 6 years"), cadence: "EVERY_N_YEARS", intervalYears: 6 },
       { ...topic("Cultural competency", "1 hr first CME-required renewal, then every 6 years"), cadence: "EVERY_N_YEARS", intervalYears: 6 },
-      { ...topic("Behavioral health", "1 hr first CME-required renewal, then every 6 years"), cadence: "EVERY_N_YEARS", intervalYears: 6 },
+      { ...topic("Behavioral health", "2 hrs first CME-required renewal, then every 6 years"), cadence: "EVERY_N_YEARS", intervalYears: 6 },
       { ...mateTopic(), cadence: "ONE_TIME" },
     ],
   },
